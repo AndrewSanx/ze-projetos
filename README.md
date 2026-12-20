@@ -6,7 +6,7 @@ Ferramentas grátis que resolvem de verdade — bots no Telegram e apps no celul
 
 Baixe os APKs na página de **[Releases](../../releases)** deste repositório. Não precisa de conta para baixar.
 
-- **Dividir Despesas** — divide a conta igual, pelo consumo ou por %, com Pix (QR Code) e cobrança no WhatsApp. Funciona offline e os dados ficam só no seu aparelho.
+- **Zé Coleta** — divide a conta e cobra a galera: igual, pelo consumo ou por %, com Pix (QR Code) e cobrança no WhatsApp. Funciona offline e os dados ficam só no seu aparelho.
 - **Zé QR** — lê QR Code e código de barras pela câmera ou galeria e cria QR Codes (Pix, WhatsApp, Wi-Fi e mais). Funciona offline, sem conta e sem anúncio.
 
 ### Como instalar
