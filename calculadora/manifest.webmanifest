@@ -1,0 +1,25 @@
+{
+  "name": "Zé Calculadora",
+  "short_name": "Zé Calculadora",
+  "lang": "pt-BR",
+  "description": "Onze calculadoras num app só: mercado, porcentagem, juros, datas e mais. Grátis, offline e sem anúncio.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#16a34a",
+  "theme_color": "#16a34a",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "categories": [
+    "utilities",
+    "productivity",
+    "finance"
+  ]
+}
